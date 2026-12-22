@@ -1,5 +1,7 @@
 live demo: https://verdant-taiyaki-08c5ba.netlify.app/
 
+Explanation video ink:https://drive.google.com/file/d/1htqalPFXDLpzbOwrOosWtydXvuvnw5Cx/view?usp=sharing
+
 # Pure Cycles 🚲
 
 ## About the Project
